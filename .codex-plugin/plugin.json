@@ -1,0 +1,21 @@
+{
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "defaultPrompt": "NinjaTelegram Portable 초기 설정을 안내해 줘. 아직 실행하지 마.",
+    "developerName": "NinjaTelegram",
+    "displayName": "NinjaTelegram Portable",
+    "longDescription": "전용 봇이 참여 중인 그룹의 활동을 확인하고 지정한 시작 시각부터의 대화를 Notion에 방별·월별로 저장합니다. 기존 기록을 대조해 중단된 작업을 이어 쓰며, 지정한 방에 메시지나 파일을 보낼 수 있습니다.",
+    "shortDescription": "텔레그램 그룹 조회·기록과 메시지 전송"
+  },
+  "name": "ninja-telegram-portable",
+  "version": "0.1.0",
+  "description": "텔레그램 그룹 조회, Notion 월별 대화 기록, 메시지·파일 전송 및 연결 진단",
+  "author": {
+    "name": "NinjaTelegram"
+  },
+  "keywords": [],
+  "skills": "./skills"
+}
